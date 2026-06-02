@@ -1,0 +1,93 @@
+1. What is the purpose of EDA?
+
+EDA (Exploratory Data Analysis) is used to understand a dataset before building machine learning models. It helps identify patterns, trends, missing values, outliers, and relationships between variables. EDA improves data quality and helps make better modeling decisions.
+
+------------------------------------------------------------
+
+2. How do boxplots help in understanding a dataset?
+
+A boxplot visually summarizes the distribution of data using:
+• Minimum value
+• First Quartile (Q1)
+• Median
+• Third Quartile (Q3)
+• Maximum value
+
+Boxplots are especially useful for detecting outliers and understanding data spread.
+
+------------------------------------------------------------
+
+3. What is correlation and why is it useful?
+
+Correlation measures the strength and direction of the relationship between two variables.
+
+Correlation values range from:
++1 = Perfect Positive Correlation
+0 = No Correlation
+-1 = Perfect Negative Correlation
+
+It is useful because it helps identify related features and supports feature selection in machine learning.
+
+------------------------------------------------------------
+
+4. How do you detect skewness in data?
+
+Skewness can be detected using:
+
+• Histograms
+• Boxplots
+• Statistical Skewness Measure
+
+Types:
+• Positive Skew: Long tail on the right side.
+• Negative Skew: Long tail on the left side.
+• Zero Skew: Symmetrical distribution.
+
+------------------------------------------------------------
+
+5. What is multicollinearity?
+
+Multicollinearity occurs when two or more independent variables are highly correlated with each other.
+
+Problems caused:
+• Unstable coefficients
+• Reduced model interpretability
+• Less reliable predictions
+
+It can be detected using Correlation Matrices and Variance Inflation Factor (VIF).
+
+------------------------------------------------------------
+
+6. What tools do you use for EDA?
+
+Common EDA tools include:
+
+• Pandas
+• NumPy
+• Matplotlib
+• Seaborn
+• Plotly
+• Jupyter Notebook
+
+These tools help in data manipulation, statistical analysis, and visualization.
+
+------------------------------------------------------------
+
+7. Can you explain a time when EDA helped you find a problem?
+
+While analyzing the Titanic dataset, EDA revealed that the Cabin column contained a large number of missing values and the Fare column had significant outliers. Detecting these issues early helped improve data preprocessing and model performance.
+
+------------------------------------------------------------
+
+8. What is the role of visualization in ML?
+
+Visualization helps understand data patterns, trends, relationships, and anomalies.
+
+Benefits:
+• Detect outliers
+• Identify correlations
+• Understand distributions
+• Support feature selection
+• Communicate findings effectively
+
+Good visualizations make machine learning analysis easier and more accurate.
